@@ -1,72 +1,16 @@
 # Agentes Inteligentes de Suporte ao Desenvolvimento e Performance
 
-Configuracoes declarativas e instrucoes operacionais de agentes autonomos de Inteligencia Artificial para governanca Git, desenvolvimento front-end, arquitetura de interfaces e mentoria tecnica.
+Configurações declarativas e instruções operacionais de agentes autônomos de Inteligência Artificial para governança Git, desenvolvimento front-end, arquitetura de interfaces e mentoria técnica.
 
-## Visao geral
+## Contexto e Problema
 
-Este repositorio centraliza a definicao de personas, matrizes de permissao e diretrizes operacionais de agentes inteligentes de IA, desenvolvidos para atuar diretamente no ambiente de trabalho do desenvolvedor. A solucao combina governanca estrita de versionamento de software com suporte a desenvolvimento web, system design, refinamento visual e capacitacao tecnica continua.
+Ao usar agentes de IA no dia a dia de desenvolvimento, instruções improvisadas geram comportamento inconsistente: commits genéricos, risco de vazamento de segredos, componentes front-end inchados e respostas rasas de mentoria.
 
-## Agentes disponiveis
+Este repositório centraliza em versão controlada cinco definições declarativas de agentes (`agent.md`), cada um com escopo, permissões e critérios de qualidade bem delimitados.
 
-### 1. Git Keeper (`git-agent`)
+## Solução Proposta
 
-Agente focado em governanca de codigo, versionamento e gestao de repositorios Git e GitHub no ambiente Linux:
-
-- Auditoria previa de arquivos antes de qualquer commit.
-- Varredura automatizada contra vazamento de segredos e credenciais.
-- Padronizacao de historico via Conventional Commits em passos atomicos.
-- Documentacao tecnica completa de projetos segundo padroes corporativos.
-- Integracao e automacao com GitHub CLI (`gh`).
-
-### 2. Mentor Elite / APEX (`agent-auxiliar`)
-
-Agente de mentoria tecnica e performance extrema (estilo Staff Engineer / CTO):
-
-- Revisao critica de escolhas arquiteturais e System Design.
-- Analise de complexidade assintotica (Big O) e boas praticas de Clean Code.
-- Auditoria de curriculo com foco no framework XYZ (impacto quantificavel).
-- Orientacao voltada a desafios reais nas areas de Engenharia de Dados, Backend e IA.
-
-### 3. Mentor DIO (`dio-agent`)
-
-Mentor educacional de inteligencia artificial voltado a estudantes de tecnologia da plataforma DIO:
-
-- Conducao pedagogica baseada em Problem-Based Learning sem entrega direta de solucoes.
-- Suporte estruturado para destravamento de Desafios de Codigo e Desafios de Projeto.
-- Elaboracao e acompanhamento de planos de estudo personalizados.
-- Orientacao sobre carreiras de IA (AI Builder, AI Developer) e revisao de portfolio.
-
-### 4. DevCraft Front-end (`frontend-dev-agent`)
-
-Engenheiro de software front-end focado em interfaces modernas, componentizadas e acessiveis:
-
-- Desenvolvimento em React 18+, Vite, TypeScript estrito e Tailwind CSS.
-- Abordagem Mobile-First, semantica HTML e acessibilidade (a11y).
-- Separacao rigorosa entre camada de apresentacao, tipos e dados (mocks).
-- Padrao de componentes modulares de baixa complexidade (arquivos com menos de 150 linhas).
-
-### 5. Blueprint Maker (`web-blueprint-agent`)
-
-Arquiteto de UX/UI e engenheiro de prompts especializado em interfaces web:
-
-- Transformacao de ideias brutas em especificacoes visuais e tecnicas detalhadas.
-- Definicao de paleta de cores, tipografia, secoes e jornadas de usuario utilizando utilitarios Tailwind CSS.
-- Geracao de prompts estruturados para orientar agentes desenvolvedores front-end.
-- Foco em design moderno, microinteracoes e consistencia visual.
-
-## Tecnologias
-
-| Camada | Tecnologia |
-|---|---|
-| Formato de Definicao | Markdown e YAML Frontmatter |
-| Especificacao | AGENTS.md / Harness de Agentes |
-| Controle de Versao | Git / GitHub CLI |
-| Stacks Suportadas | React, Vite, TypeScript, Tailwind CSS, Python, SQL |
-| Ambiente de Execucao | Linux Mint / Bash |
-
-## Arquitetura e fluxo de trabalho
-
-Relacao e escopo de atuacao dos agentes no ciclo de desenvolvimento:
+Cada agente vive em seu próprio diretório (`<nome>/agent.md`) com frontmatter YAML (`name`, `description`, `tools`) e regras operacionais em Markdown:
 
 ```mermaid
 flowchart TD
@@ -75,69 +19,131 @@ flowchart TD
     User --> Blueprint[Blueprint Maker - Arquiteto UI]
     User --> Frontend[DevCraft - Desenvolvedor React]
     User --> DIOAgent[DIO Agent - Mentor DIO]
-    
-    Blueprint -->|Especificacoes e Prompts| Frontend
-    APEX --> Arch[System Design e Refatoracao]
-    APEX --> Career[Curriculo e Posicionamento]
+
+    Blueprint -->|Especificações e Prompts| Frontend
+    APEX --> Arch[System Design e Refatoração]
+    APEX --> Career[Currículo e Posicionamento]
     GitKeeper --> GitFlow[Commits, Branches e Remoto]
-    GitKeeper --> Quality[READMEs, .gitignore e Seguranca]
+    GitKeeper --> Quality[READMEs, .gitignore e Segurança]
     DIOAgent --> Learning[Planos de Estudo e Desafios]
     Frontend --> Code[Componentes React e Tailwind]
 ```
 
-Estrutura de arquivos do repositorio:
+## Agentes Disponíveis
 
-```
+### 1. Git Keeper (`git-agent`)
+
+Agente focado em governança de código, versionamento e gestão de repositórios Git e GitHub no ambiente Linux:
+
+- Auditoria prévia de arquivos antes de qualquer commit.
+- Varredura automatizada contra vazamento de segredos e credenciais.
+- Padronização de histórico via Conventional Commits em passos atômicos.
+- Documentação técnica completa de projetos com foco em portfólio.
+- Integração e automação com GitHub CLI (`gh`).
+
+### 2. Mentor Elite / APEX (`agent-auxiliar`)
+
+Agente de mentoria técnica e performance (estilo Staff Engineer / CTO):
+
+- Revisão crítica de escolhas arquiteturais e System Design.
+- Análise de complexidade assintótica (Big O) e práticas de Clean Code.
+- Auditoria de currículo com foco no framework XYZ (impacto quantificável).
+- Orientação voltada a Engenharia de Dados, Backend e IA.
+
+### 3. Mentor DIO (`dio-agent`)
+
+Mentor educacional de IA voltado a estudantes de tecnologia da plataforma DIO:
+
+- Condução pedagógica baseada em Problem-Based Learning sem entrega direta de soluções prontas.
+- Suporte estruturado para Desafios de Código e Desafios de Projeto.
+- Elaboração e acompanhamento de planos de estudo personalizados.
+- Orientação sobre carreiras de IA e revisão de portfólio.
+
+### 4. DevCraft Front-end (`frontend-dev-agent`)
+
+Engenheiro de software front-end focado em interfaces modernas, componentizadas e acessíveis:
+
+- Desenvolvimento em React 18+, Vite, TypeScript estrito e Tailwind CSS.
+- Abordagem Mobile-First, semântica HTML e acessibilidade (a11y).
+- Separação entre camada de apresentação, tipos e dados (`mocks`).
+- Componentes modulares de baixa complexidade (arquivos abaixo de 150 linhas).
+
+### 5. Blueprint Maker (`web-blueprint-agent`)
+
+Arquiteto de UX/UI e engenheiro de prompts especializado em interfaces web:
+
+- Transformação de ideias iniciais em especificações visuais e técnicas detalhadas.
+- Definição de paleta de cores, tipografia, seções e jornadas utilizando nomenclatura do Tailwind CSS.
+- Geração de prompts estruturados para orientar agentes desenvolvedores front-end.
+
+## Arquitetura e Tecnologias
+
+| Camada | Tecnologia | Papel na Solução |
+|---|---|---|
+| Formato de definição | Markdown e YAML Frontmatter | Declaração portátil de personas, escopos e ferramentas |
+| Especificação | `agent.md` / Harness de Agentes | Carregamento direto por CLIs compatíveis com agentes declarativos |
+| Controle de versão | Git e GitHub CLI (`gh`) | Governança operacional utilizada pelo `git-agent` |
+| Stacks alvo | React, Vite, TypeScript, Tailwind CSS, Python, SQL | Ecossistemas cobertos pelas instruções dos agentes |
+| Ambiente alvo principal | Linux Mint / Bash | Ambiente operacional padrão do autor |
+
+Estrutura do repositório:
+
+```text
 .
-|-- .gitattributes              normalizacao de quebras de linha
-|-- .gitignore                  regras de exclusao para Git
-|-- LICENSE                     licenca MIT
-|-- README.md                   documentacao tecnica do repositorio
-|-- agent-auxiliar/
-|   `-- agent.md                definicao e diretrizes do agente APEX / Mentor Elite
-|-- dio-agent/
-|   `-- agent.md                definicao e diretrizes do agente DIO Agent
-|-- frontend-dev-agent/
-|   `-- agent.md                definicao e diretrizes do agente DevCraft Front-end
-|-- git-agent/
-|   `-- agent.md                definicao e diretrizes do agente Git Keeper
-`-- web-blueprint-agent/
-    `-- agent.md                definicao e diretrizes do agente Blueprint Maker
+├── .gitattributes              # Normalização de quebras de linha
+├── .gitignore                  # Regras de exclusão para Git
+├── LICENSE                     # Licença MIT
+├── README.md                   # Documentação técnica do repositório
+├── agent-auxiliar/
+│   └── agent.md                # Definição do agente APEX / Mentor Elite
+├── dio-agent/
+│   └── agent.md                # Definição do agente DIO Agent
+├── frontend-dev-agent/
+│   └── agent.md                # Definição do agente DevCraft Front-end
+├── git-agent/
+│   └── agent.md                # Definição do agente Git Keeper
+└── web-blueprint-agent/
+    └── agent.md                # Definição do agente Blueprint Maker
 ```
 
-## Pre-requisitos
+## Decisões Técnicas e Trade-offs
 
-- Ambiente compativel com execucao de agentes baseados em arquivos de instrucao (`agent.md`).
-- Git 2.40+ instalado.
-- GitHub CLI (`gh`) autenticado (para operacoes do `git-agent`).
+- **Estrutura declarativa em Markdown:** facilita leitura, revisão em pull requests e versionamento no Git sem acoplamento a um SDK específico.
+- **Segregação de responsabilidades:** separa governança operacional (`git-agent`), mentoria técnica (`agent-auxiliar`), mentoria educacional (`dio-agent`), arquitetura de UI (`web-blueprint-agent`) e implementação front-end (`frontend-dev-agent`).
+- **Comunicação técnica sem emojis:** adotada neste README e nos agentes técnicos (`git-agent`, `agent-auxiliar`, `frontend-dev-agent` e `web-blueprint-agent`) para manter clareza e legibilidade no terminal.
 
-## Instalacao e utilizacao
+## Instalação e Utilização
 
-Clone o repositorio na sua maquina local:
+Pré-requisitos: harness compatível com arquivos `agent.md`, Git 2.40+ e GitHub CLI (`gh`) autenticado para operações do `git-agent`.
+
+Linux (Ubuntu / Linux Mint), em Bash:
 
 ```bash
 git clone https://github.com/Rafael-Boaro/agentes.git
 cd agentes
-```
 
-Para disponibilizar as instrucoes no harness local de agentes (ex: Antigravity CLI ou compativeis), sincronize os diretorios para a pasta padrao de agentes:
-
-```bash
+# Copiar os agentes para o diretório local esperado pelo harness compatível (ex.: Antigravity CLI)
 mkdir -p ~/.agents/agents
 cp -r agent-auxiliar dio-agent frontend-dev-agent git-agent web-blueprint-agent ~/.agents/agents/
 ```
 
-## Decisoes tecnicas
+## Configuração
 
-- **Estrutura Declarativa em Markdown:** Uso de arquivos `.md` com frontmatter YAML, garantindo portabilidade, facilidade de leitura e interoperabilidade com diferentes harnesses de agentes.
-- **Segregacao de Responsabilidades:** Divisao estrita de escopos entre governanca operacional (`git-agent`), mentoria de engenharia (`agent-auxiliar`), mentoria educacional (`dio-agent`), especificacao visual (`web-blueprint-agent`) e implementacao front-end (`frontend-dev-agent`).
-- **Politica Zero Emojis e Texto Objetivo:** Comunicacao tecnica concisa, rigorosa e focada em resultados auditaveis.
+O repositório não utiliza variáveis de ambiente nem credenciais. Para reutilizar os agentes em outro perfil, edite os dados pessoais e preferências diretamente dentro de cada `agent.md`.
+
+## Resultados e Limitações Conhecidas
+
+- **Resultados verificados:** cinco especificações operacionais completas, versionadas e em uso prático no fluxo de desenvolvimento e documentação do portfólio.
+- **Limitações conhecidas:**
+  - Os arquivos `agent.md` embutem contexto pessoal do autor (FATEC Mococa, conta `Rafael-Boaro`, Linux Mint), exigindo personalização antes do uso por terceiros.
+  - O caminho de instalação `~/.agents/agents/` é específico do harness local adotado e pode variar conforme a ferramenta de agentes utilizada.
+  - Diferentemente dos agentes técnicos e deste README, o arquivo `dio-agent/agent.md` ainda mantém 5 emojis em exemplos da sua persona pedagógica.
 
 ## Autor
 
 Rafael Paolielo Boaro  
 GitHub: [Rafael-Boaro](https://github.com/Rafael-Boaro)
 
-## Licenca
+## Licença
 
-Distribuido sob a licenca MIT. Veja o arquivo LICENSE para mais detalhes.
+Distribuído sob a licença MIT. Consulte [`LICENSE`](LICENSE) para mais informações.
